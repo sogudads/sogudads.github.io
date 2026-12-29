@@ -40,7 +40,7 @@ section{padding-block:calc(var(--gap)/2)}
 .mark{display:grid;place-items:center;width:100%}
 .mark>*{grid-area:1/1}
 .so{display:flex;justify-content:center;align-items:center;color:#fff;font:200 clamp(92px,21vw,270px)/1 "Barlow Condensed",sans-serif;transform-origin:0 0}
-.s{display:inline-block;font-weight:200;transform:scale(0);animation:pop .45s .75s cubic-bezier(.3,1.8,.5,1) forwards}
+.s{display:inline-block;font-weight:200;transform:scale(0);animation:sPop .45s .75s cubic-bezier(.3,1.8,.5,1) forwards}
 .o{width:.3em;height:.7em;border:.03em solid #fff;border-radius:.18em;flex:none;margin-left:.07em}
 .o.first{animation:load .75s cubic-bezier(.5,0,.3,1),dance .5s 1.75s ease-in-out 2}
 .o.more{width:0;border-width:0;margin-left:0;opacity:0;animation:grow .4s cubic-bezier(.3,1.8,.5,1) forwards,dance .5s ease-in-out 2}
@@ -49,7 +49,7 @@ section{padding-block:calc(var(--gap)/2)}
 .wheel circle{transform-box:fill-box;transform-origin:center;animation:load .7s linear infinite}
 .land img{position:absolute;inset:0;width:100%;height:100%;opacity:0}
 @keyframes load{to{transform:rotate(540deg)}}
-@keyframes pop{to{transform:none}}
+@keyframes sPop{to{transform:none}}
 @keyframes grow{to{width:.3em;border-width:.03em;margin-left:.07em;opacity:1}}
 @keyframes dance{25%{transform:translateY(-.2em) scale(.86,1.14)}60%{transform:translateY(.04em) scale(1.25,.8)}}
 #skip{position:absolute;bottom:26px;background:none;border:0;color:var(--ink);font:500 16px Figtree,sans-serif;padding:12px;cursor:pointer}
