@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So Gud Ads | Marketing that keeps moving crews busy</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Keith at So Gud Ads makes and runs ads for moving companies in the USA, UK and Australia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700;900&family=Barlow+Condensed:wght@200&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<style>
+/* ---- layout and look ---- */
+:root{--ink:#141414;--soft:#5c5c5c;--paper:#f6f6f6;--card:#fff;--line:#e4e4e4;--brand:#ff5000;--gut:clamp(16px,4vw,48px);--gap:clamp(72px,9vw,128px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.6 Figtree,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+body.locked{overflow:hidden}
+h1,h2,h3{font-family:Gabarito,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(42px,6.6vw,88px)}
+h2{font-size:clamp(34px,4.4vw,58px)}
+h3{font-size:clamp(20px,2vw,25px);line-height:1.2}
+p{text-wrap:pretty;max-width:60ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:var(--gut)}
+section{padding-block:calc(var(--gap)/2)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:99px;border:1px solid #d4d4d4;background:#fff;color:var(--ink);font:700 17px Figtree,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.btn.main{background:var(--brand);border-color:var(--brand)}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:clamp(24px,4.4vw,60px)}
+
+/* Intro */
+#intro{position:fixed;inset:0;z-index:50;background:var(--brand);display:grid;place-items:center;cursor:pointer;transition:transform .8s cubic-bezier(.76,0,.24,1)}
+#intro.up{transform:translateY(-101%)}
+#intro[hidden]{display:none}
+.mark{display:grid;place-items:center;width:100%}
+.mark>*{grid-area:1/1}
+.so{display:flex;justify-content:center;align-items:center;color:#fff;font:200 clamp(92px,21vw,270px)/1 "Barlow Condensed",sans-serif;transform-origin:0 0}
+.s{display:inline-block;font-weight:200;transform:scale(0);animation:pop .45s .75s cubic-bezier(.3,1.8,.5,1) forwards}
+.o{width:.3em;height:.7em;border:.03em solid #fff;border-radius:.18em;flex:none;margin-left:.07em}
+.o.first{animation:load .75s cubic-bezier(.5,0,.3,1),dance .5s 1.75s ease-in-out 2}
+.o.more{width:0;border-width:0;margin-left:0;opacity:0;animation:grow .4s cubic-bezier(.3,1.8,.5,1) forwards,dance .5s ease-in-out 2}
+.land{position:relative;width:min(88vw,940px);aspect-ratio:970/200}
+#truck{position:absolute;left:0;bottom:-8%;width:39%;opacity:0;overflow:visible}
+.wheel circle{transform-box:fill-box;transform-origin:center;animation:load .7s linear infinite}
+.land img{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+@keyframes load{to{transform:rotate(540deg)}}
+@keyframes pop{to{transform:none}}
+@keyframes grow{to{width:.3em;border-width:.03em;margin-left:.07em;opacity:1}}
+@keyframes dance{25%{transform:translateY(-.2em) scale(.86,1.14)}60%{transform:translateY(.04em) scale(1.25,.8)}}
+#skip{position:absolute;bottom:26px;background:none;border:0;color:var(--ink);font:500 16px Figtree,sans-serif;padding:12px;cursor:pointer}
+
+/* Floating menu */
+header{position:sticky;top:16px;z-index:10;pointer-events:none}
+header .wrap{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;width:max-content;max-width:calc(100vw - 24px);padding:7px 7px 7px 22px;background:var(--brand);color:var(--ink);border-radius:99px;box-shadow:0 10px 30px rgba(0,0,0,.16)}
+header a{font-weight:600;color:var(--ink);text-decoration:none;font-size:16px;padding:10px 4px}
+header a:hover{text-decoration:underline;text-underline-offset:4px}
+.logo{background:none;border:0;padding:0;cursor:pointer;flex:none}
+.logo img{width:166px;height:auto}
+header .btn{min-height:44px;padding:0 20px;font-size:16px}
+header .btn.main{background:var(--ink);border-color:var(--ink);color:#fff}
+header .btn.main:hover{background:#fff;border-color:#fff;color:var(--ink)}
+
+/* Hero */
+.hero{padding-top:clamp(64px,8vw,112px)}
+.herotext{text-align:center;display:grid;justify-items:center;gap:26px;margin-bottom:clamp(44px,5vw,64px)}
+.herotext h1{max-width:13ch}
+.herotext .lead{max-width:50ch;margin:0 auto 26px}
+.herotext .row{justify-content:center}
+.board{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:clamp(18px,2.8vw,36px);box-shadow:0 24px 60px rgba(0,0,0,.06)}
+.boardtop{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.boardtop p{font:700 22px Gabarito,sans-serif}
+.switch{display:flex;background:#ededed;border-radius:99px;padding:4px}
+.switch button{border:0;background:none;color:var(--ink);font:600 16px Figtree,sans-serif;min-height:44px;padding:0 18px;border-radius:99px;cursor:pointer}
+.switch button[aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:72px repeat(6,1fr);gap:8px;font-size:15px}
+.grid>*{display:flex;align-items:center;min-width:0}
+.day{color:var(--soft)}
+.job{height:62px;border-radius:14px;padding:0 13px;border:1.5px dashed #cfcfcf;color:transparent;overflow:hidden;white-space:nowrap;transition:background .35s,color .35s,border-color .35s}
+.job i{font-style:normal;white-space:pre}
+.job.on{background:var(--brand);border:1.5px solid var(--brand);color:#fff;font-weight:700}
+
+/* Pen notes */
+.pen{font:400 34px/1 "Reenie Beanie",cursive;letter-spacing:.01em;color:var(--ink)}
+.lead .pen{font-size:1.75em;line-height:.6;white-space:nowrap;margin-right:.08em}
+.boardnote{margin-top:22px;text-align:right;transform:rotate(-2deg);max-width:none}
+.polaroid .pen{position:absolute;left:0;right:0;bottom:9px;text-align:center;margin:0}
+.keith .signoff{display:flex;align-items:center;gap:16px;margin-top:22px}
+.keith .sign{font-size:58px;transform:rotate(-4deg);transform-origin:left}
+.keith .role{font:400 15px/1.3 Figtree,sans-serif;color:#6b6b6b}
+.todo li.pen{color:var(--brand);font:400 clamp(38px,3.8vw,50px)/1 "Reenie Beanie",cursive;padding-top:22px}
+
+/* Thoughts */
+.think{padding-block:var(--gap)}
+.think>div:first-child{text-align:center;display:grid;justify-items:center;gap:20px;margin-bottom:52px}
+.thoughts{display:grid;gap:16px;max-width:900px;margin:auto}
+.thoughts p{background:#fff;border:1px solid var(--line);border-radius:28px 28px 28px 6px;padding:20px 28px;font:600 clamp(19px,2.1vw,26px)/1.3 Gabarito,sans-serif;width:fit-content;max-width:min(560px,92%)}
+.thoughts p:nth-child(even){justify-self:end;border-radius:28px 28px 6px 28px;background:var(--ink);border-color:var(--ink);color:#fff}
+.js .thoughts p{opacity:0;transform:translateY(24px) scale(.96);transition:opacity .45s,transform .45s cubic-bezier(.3,1.5,.5,1)}
+.js .thoughts p.in{opacity:1;transform:none}
+
+/* Ads */
+.ads{padding-inline:0}
+.split{text-align:center;display:grid;justify-items:center;gap:20px;margin-bottom:48px}
+.split h2{max-width:17ch}
+.ads{overflow-x:clip}
+.clips{--h:min(400px,84vw);display:flex;overflow-x:auto;scrollbar-width:none;margin:0 calc(50% - 50vw);padding:22px 0}
+.clips::-webkit-scrollbar{display:none}
+.clip{flex:none;height:var(--h);margin-right:18px;aspect-ratio:9/16;object-fit:cover;border-radius:24px;background:#ddd;cursor:pointer;transition:transform .35s cubic-bezier(.2,.8,.3,1),box-shadow .35s}
+.clip.square{aspect-ratio:1}
+.clip:nth-child(4n+1){transform:rotate(-1.2deg)}.clip:nth-child(4n){transform:rotate(1.2deg)}
+@media(hover:hover){.clip:hover{transform:scale(1.03);box-shadow:0 18px 40px rgb(20 20 20/.2)}}
+.ph{background:#e5e5e5;border-radius:24px;display:grid;place-items:center;text-align:center;padding:20px;color:#4c4c4c;font-size:16px;line-height:1.4}
+
+/* Story */
+.storycard{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,5vw,68px);align-items:center}
+.story h2{font-size:clamp(32px,3.7vw,48px)}
+.video{position:relative;aspect-ratio:9/5;border-radius:24px;overflow:hidden;background:var(--ink)}
+.video video{display:block;width:100%;height:100%;object-fit:cover}
+.playbtn{position:absolute;inset:0;border:0;background:none;cursor:pointer}
+.playbtn .play{right:auto;left:12px;bottom:12px;width:auto;aspect-ratio:auto;border-radius:99px;display:flex;align-items:center;gap:8px;padding:11px 18px 11px 14px;font:700 17px/1.2 Figtree,sans-serif;color:var(--ink);transform-origin:0 100%}
+.playbtn .play svg{width:22px;height:22px;flex:none}
+@media(max-width:480px){.playbtn .play{left:10px;bottom:10px;gap:6px;padding:10px 14px 10px 10px;font-size:15px;white-space:nowrap}.playbtn .play svg{width:20px;height:20px}}
+.playbtn:hover .play{transform:scale(1.05)}
+.playbtn:focus-visible{outline-offset:-6px;outline-color:#fff}
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,500px));justify-content:center;align-items:center;gap:18px 26px;margin-top:32px}
+.said h3{font-size:clamp(27px,2.7vw,34px);line-height:1.12;margin:0}
+.storycard .said{margin-bottom:22px}
+.said .pen{font-size:29px;line-height:1.1;margin:8px 0 0}
+.comments img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 1px 2px rgb(20 20 20/.08),0 8px 24px rgb(20 20 20/.09)}
+.comments img:nth-child(odd){transform:rotate(-1deg)}
+.comments img:nth-child(even){transform:rotate(1deg)}
+.comments img{position:relative;transition:transform .35s cubic-bezier(.2,.8,.3,1),box-shadow .35s}
+@media(hover:hover){.comments img:hover{z-index:1;transform:scale(1.05);box-shadow:0 2px 4px rgb(20 20 20/.08),0 18px 40px rgb(20 20 20/.18)}}
+blockquote{font:700 26px/1.3 Gabarito,sans-serif;margin-top:20px}
+cite{display:block;font-family:Figtree,sans-serif;font-weight:400;font-style:normal;color:var(--soft);font-size:16px;margin-top:6px}
+table{width:100%;border-collapse:collapse;margin-top:28px}
+th,td{text-align:left;padding:14px 12px 14px 0;border-top:1px solid var(--line);font-weight:400}
+thead th{border:0;color:var(--soft);padding-block:6px;font-size:16px}
+td:last-child{font-weight:700}
+.second{margin-top:24px;font-size:18px}
+
+/* Calls + to-do */
+.callcard{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,5vw,68px);align-items:center}
+.calls{padding-bottom:9px}
+.calls h2{font-size:clamp(32px,3.7vw,48px);margin-bottom:34px}
+.calls dt{font:700 23px/1.25 Gabarito,sans-serif}
+.callrow+.callrow{margin-top:26px}
+.calls dd,.calls dd:last-child{margin:6px 0 0;color:var(--soft);max-width:52ch}
+.cust,.you,.rivals>g{transform-box:fill-box;transform-origin:50% 100%}
+.cust{transform-origin:50% 50%}
+.line{fill:none;stroke:#141414;stroke-width:1.6;stroke-opacity:.5;stroke-linecap:round}
+.zone{fill:none;stroke:#141414;stroke-width:1.6;stroke-opacity:.7;stroke-linejoin:round}
+.veil{fill:#f1f0ee;fill-opacity:.62}
+.cust,.you rect{filter:drop-shadow(0 1.5px 2.5px rgb(20 20 20/.35))}
+.live .map .veil{fill-opacity:0;transition:fill-opacity .3s}
+.live .map.in .veil{fill-opacity:.62;transition:fill-opacity .9s 1s}
+.live .map.in .you{opacity:1;animation:drop .6s .2s cubic-bezier(.3,1.5,.5,1) both}
+.live .map .zone{stroke-dasharray:1;stroke-dashoffset:1}
+.live .map.in .zone{animation:zone 1.1s .7s ease-out forwards}
+.live .map.in .cust{opacity:1;animation:pop .45s calc(1.6s + var(--i)*.75s) cubic-bezier(.3,1.6,.5,1) both}
+.live .map .line{stroke-dasharray:1;stroke-dashoffset:1}
+.live .map.in .line{opacity:1;animation:draw .4s calc(1.95s + var(--i)*.75s) ease-in forwards}
+@keyframes drop{from{opacity:0;transform:translateY(-90px)}}
+@keyframes zone{to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0;transform:scale(0)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.map{position:relative;border-radius:24px;overflow:hidden}
+.map img{width:100%;height:auto}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.todo{padding-top:9px}
+.todocard{background:var(--ink);border-color:var(--ink);color:#fff;display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,5vw,68px)}
+.todo h2{font-size:clamp(32px,3.7vw,48px)}
+.todo p{margin-top:20px}
+.todo ul{list-style:none;padding:0;font:700 clamp(21px,2.2vw,28px)/1.25 Gabarito,sans-serif}
+.todo li{padding:14px 0;border-bottom:1.5px solid #3a3a3a}
+.todo li:first-child{padding-top:0}.todo li:last-child{border:0;padding-bottom:0}
+.todo s{text-decoration:none;background:linear-gradient(var(--brand),var(--brand)) no-repeat 0 56%/0 3px;transition:background-size .7s}
+.todo.seen s{background-size:100% 3px}
+.todo li:nth-child(2) s{transition-delay:.25s}.todo li:nth-child(3) s{transition-delay:.5s}.todo li:nth-child(4) s{transition-delay:.75s}.todo li:nth-child(5) s{transition-delay:1s}
+
+/* Keith */
+.keithcard{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(36px,6vw,84px);align-items:center}
+.keith h2{margin-bottom:24px}
+.keith p+p{margin-top:16px}
+.keith .row{margin-top:28px}
+.photos{position:relative;padding:20px 10px}
+.polaroid{background:#fff;padding:12px 12px 48px;box-shadow:0 16px 44px rgba(0,0,0,.17);transform:rotate(4deg);transition:transform .4s}
+.photos:hover .polaroid{transform:rotate(1deg)}
+.polaroid img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 28%}
+.polaroid.back{position:absolute;inset:20px 10px;transform:rotate(-7deg)}
+
+.free h2,.faq h2{text-align:center}
+.watch{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(28px,4vw,56px);align-items:center;margin-top:40px;padding:clamp(16px,2.4vw,32px)}
+.yt{position:relative;display:block;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:var(--ink)}
+.yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.play{position:absolute;right:16px;bottom:16px;width:clamp(52px,6vw,72px);aspect-ratio:1;border-radius:50%;background:var(--brand);display:grid;place-items:center;padding-left:4px;transition:transform .2s}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;opacity:0;transition:opacity .6s}
+.yt iframe.on{opacity:1}
+.ytlinks{display:flex;flex-wrap:wrap;gap:10px}
+.ytlinks .btn{padding:0 22px}
+.watch h3{font-size:clamp(24px,2.5vw,32px)}
+.watch p{margin-top:14px;color:var(--soft)}
+.watch .pen{color:var(--ink);margin:20px 0 24px;transform:rotate(-2deg)}
+.faq>div{max-width:780px;margin:36px auto 0}
+details{border-bottom:1px solid #d9d9d9}
+summary{font-weight:700;font-size:19px;padding:20px 40px 20px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;font-size:26px;line-height:32px;font-weight:400}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:22px;color:var(--soft)}
+.end{text-align:center;padding-block:var(--gap)}
+.end h2{font-size:clamp(40px,6.6vw,88px);max-width:none;margin:0 auto 24px}
+.end .lead{margin:0 auto 30px;max-width:52ch}
+.end .row{justify-content:center}
+footer{color:var(--soft);padding-bottom:32px;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 28px}
+footer a,footer span{padding-block:8px}
+footer span{margin-right:auto}
+
+dialog{margin:auto;border:0;border-radius:32px;padding:clamp(26px,5vw,40px);width:min(460px,calc(100vw - 32px));color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog p{margin:10px 0 22px;color:var(--soft)}
+dialog h3{font-size:30px}
+dialog .btn{width:100%;margin-bottom:10px}
+#close{border-color:transparent;margin:0}
+#note{margin:4px 0;color:var(--ink);font-weight:500}
+
+@media(max-width:860px){
+ .comments{grid-template-columns:minmax(0,500px);margin-top:20px;gap:14px}
+ .video:has(.playbtn){aspect-ratio:4/3}
+ header .hide{display:none}
+ .storycard,.callcard,.todocard,.keithcard{grid-template-columns:minmax(0,1fr)}
+ .watch{grid-template-columns:minmax(0,1fr)}
+ .watch>div{padding:0 8px 12px}
+ .grid{grid-template-columns:54px repeat(6,1fr);gap:5px;font-size:14px}
+ .job{padding:0;justify-content:center;height:50px;border-radius:10px}
+ .photos{max-width:360px}
+ .polaroid .pen{font-size:28px;bottom:12px}
+}
+@media(max-width:680px){
+ .job i{display:none}
+ .grid{grid-template-columns:46px repeat(6,1fr);gap:4px;font-size:12.5px}
+ .job{font-size:12px;letter-spacing:-.01em}
+ .boardnote{font-size:29px}
+ .keith .row .btn{padding:0 18px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div id="intro" hidden>
+  <div class="mark" aria-hidden="true"><div class="so" id="so"></div><div class="land"><div id="land"></div>
+    <svg id="truck" viewBox="0 0 400 270"><rect x="4" y="6" width="268" height="212" rx="12" fill="#fff"/><path d="M282 72h62a16 16 0 0 1 14 8l32 56a22 22 0 0 1 4 12v58a12 12 0 0 1-12 12H282z" fill="#141414"/><path d="M304 92h36l24 44h-60z" fill="#ff5000"/><rect x="262" y="196" width="30" height="16" fill="#141414"/><g fill="#141414"><circle cx="78" cy="226" r="40"/><circle cx="326" cy="226" r="40"/></g><g class="wheel" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="26 9"><circle cx="78" cy="226" r="19"/><circle cx="326" cy="226" r="19"/></g></svg></div></div>
+  <button id="skip">Skip</button>
+</div>
+
+<header><div class="wrap">
+  <button class="logo" id="replay" aria-label="So Gud Ads, replay intro"><img src="images/logo-menu.png" width="970" height="200" alt=""></button>
+  <a class="hide" href="#ads">The ads</a><a class="hide" href="#story">Results</a><a class="hide" href="#keith">Keith</a>
+  <button class="btn main" data-book>Book a call</button>
+</div></header>
+
+<main>
+<section class="hero wrap">
+  <div class="herotext">
+    <h1>You didn't buy a truck to watch it sit in the yard.</h1>
+    <div>
+      <p class="lead">You want the crew out, the phone ringing, and next month already filling up. <span class="pen">No worries.</span> I run ads that make that happen for moving companies.</p>
+      <div class="row"><button class="btn main" data-book>Book a call with me</button><a class="btn" href="https://wa.me/917977119634">WhatsApp me</a></div>
+    </div>
+  </div>
+  <div class="board">
+    <div class="boardtop"><p>You know both of these weeks.</p>
+      <div class="switch"><button id="slow" aria-pressed="true">The quiet one</button><button id="busy" aria-pressed="false">The good one</button></div>
+    </div>
+    <div class="grid" id="grid" role="img" aria-label="Example week for three trucks. In a quiet week they have 4 jobs between them. In a good week every truck is booked every day."></div>
+    <p class="pen boardnote" id="boardnote" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="wrap think">
+  <div><h2>It's 11pm. You're still doing the maths.</h2>
+  <p class="lead">You can't plan a second truck when you can't see past Friday. Get the work steady and most of these go quiet.</p></div>
+  <div class="thoughts">
+    <p>"If next week's slow, do I send the crew home again?"</p>
+    <p>"And if I do, will they still be mine when it picks up?"</p>
+    <p>"I paid for leads. Half never answered. The rest wanted it cheaper."</p>
+    <p>"I'm still paying for that truck whether it moves or not."</p>
+    <p>"When did I last take a proper week off?"</p>
+  </div>
+</section>
+
+<section class="ads" id="ads"><div class="wrap">
+  <div class="split"><h2>Nobody needs a mover until the day they really do.</h2>
+  <p class="lead">So I make ads people enjoy on all the other days. They laugh, they comment, they remember your name. Then the lease runs out, and they already know who to call.</p></div>
+  <div class="clips">
+    <video class="clip" src="media/ad-beach.mp4" poster="media/ad-beach.jpg" muted loop playsinline preload="none" aria-label="KangPack ad: a man relaxes at the beach on his moving day"></video>
+    <video class="clip" src="media/ad-street.mp4" poster="media/ad-street.jpg" muted loop playsinline preload="none" aria-label="KangPack ad: a street interview in front of the truck"></video>
+    <video class="clip square" src="media/ad-vanguy.mp4" poster="media/ad-vanguy.jpg" muted loop playsinline preload="none" aria-label="Vanguy Movers ad: moving day does not have to be stressful"></video>
+    <video class="clip" src="media/ad-founder.mp4" poster="media/ad-founder.jpg" muted loop playsinline preload="none" aria-label="Vanguy ad: the owner walks past his truck and talks to camera"></video>
+  </div>
+  <div class="comments"><div class="said"><h3>We made the ad.<br>People left these.</h3><p class="pen">unfiltered, straight from the comments</p></div>
+    <img src="images/comment-1.jpg" width="1040" height="235" loading="lazy" alt="Instagram comment: best ad ever Im sold">
+    <img src="images/comment-2.jpg" width="1050" height="278" loading="lazy" alt="Instagram comment: I miss the acting of these guys. I'm so invested, anytime I see the logo">
+    <img src="images/comment-3.jpg" width="700" height="176" loading="lazy" alt="Instagram comment: Great marketing guys"></div>
+</div></section>
+
+<section class="wrap story" id="story"><div class="panel storycard">
+  <div><div class="said"><h3>What it's actually like working with me.</h3><p class="pen">hear it from my clients</p></div>
+  <div class="video" id="testimonial"><video src="media/kangpack-testimonial.mp4" poster="media/kangpack-crew.jpg" preload="none" playsinline><track kind="captions" src="media/kangpack-testimonial.vtt" srclang="en" label="English" default></video>
+    <button class="playbtn" aria-label="Watch their testimonial, KangPack Removals, 1 minute 22 seconds"><span class="play"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="#141414"/></svg>Watch their testimonial (1:22)</span></button></div></div>
+  <div>
+    <h2>First the phone got busy. Then they ran out of trucks.</h2>
+    <blockquote>"It literally changed our life."<cite>The owners of KangPack Removals, Sydney</cite></blockquote>
+    <table><thead><tr><th scope="col"><span style="position:absolute;clip-path:inset(50%)">Measure</span></th><th scope="col">When we started</th><th scope="col">A year on</th></tr></thead>
+    <tbody><tr><th scope="row">Google reviews</th><td>About 250</td><td>600+</td></tr>
+    <tr><th scope="row">Hourly rate</th><td>$140</td><td>$150</td></tr>
+    <tr><th scope="row">Trucks</th><td>What they had</td><td>2 more</td></tr></tbody></table>
+    <p class="second lead">We're still working together. Another client has since added a truck too.</p>
+  </div>
+</div></section>
+
+<section class="wrap calls"><div class="panel callcard" id="calls">
+  <div><h2>Every call is a customer worth your time.</h2>
+  <dl><div class="callrow"><dt>Someone who already knows your rates</dt><dd>They've seen what you charge and still got in touch. You're not starting the call by defending your price.</dd></div>
+  <div class="callrow"><dt>Someone only you are calling</dt><dd>I don't sell the same person to four other movers. Their details go to you and nobody else.</dd></div>
+  <div class="callrow"><dt>Someone in your area, which stays yours</dt><dd>While we work together, I won't take on another mover where you work. Your competitor can call me. I'll say no.</dd></div></dl></div>
+  <div class="map"><img src="images/map.svg" width="960" height="1040" alt="">
+  <svg viewBox="0 0 480 520" role="img" aria-label="A street map with your service area marked. Customers inside it connect only to you. Other movers are outside it.">
+    <g class="rivals"><g transform="translate(52 96) scale(.7)"><path d="M0 0C-5-12-17-19-17-33a17 17 0 0 1 34 0C17-19 5-12 0 0Z" fill="#77736c" stroke="#fff" stroke-width="2.5"/><circle cy="-33" r="6.5" fill="#fff"/></g><g transform="translate(424 72) scale(.7)"><path d="M0 0C-5-12-17-19-17-33a17 17 0 0 1 34 0C17-19 5-12 0 0Z" fill="#77736c" stroke="#fff" stroke-width="2.5"/><circle cy="-33" r="6.5" fill="#fff"/></g><g transform="translate(436 470) scale(.7)"><path d="M0 0C-5-12-17-19-17-33a17 17 0 0 1 34 0C17-19 5-12 0 0Z" fill="#77736c" stroke="#fff" stroke-width="2.5"/><circle cy="-33" r="6.5" fill="#fff"/></g><g transform="translate(44 466) scale(.7)"><path d="M0 0C-5-12-17-19-17-33a17 17 0 0 1 34 0C17-19 5-12 0 0Z" fill="#77736c" stroke="#fff" stroke-width="2.5"/><circle cy="-33" r="6.5" fill="#fff"/></g></g>
+    <path class="veil" fill-rule="evenodd" d="M0 0H480V520H0ZM116 146 176 128 204 98 292 108 318 134 378 150 398 214 420 250 408 330 384 352 370 408 268 424 236 408 150 416 122 366 84 340 92 262 74 220Z"/>
+    <path class="zone" pathLength="1" d="M116 146 176 128 204 98 292 108 318 134 378 150 398 214 420 250 408 330 384 352 370 408 268 424 236 408 150 416 122 366 84 340 92 262 74 220Z"/>
+    <path class="line" style="--i:0" pathLength="1" d="M158 186Q212 214 240 268"/><path class="line" style="--i:1" pathLength="1" d="M262 142Q231 201 240 268"/><path class="line" style="--i:2" pathLength="1" d="M380 300Q305 306 240 268"/><path class="line" style="--i:3" pathLength="1" d="M338 356Q303 296 240 268"/><path class="line" style="--i:4" pathLength="1" d="M166 362Q188 303 240 268"/><path class="line" style="--i:5" pathLength="1" d="M118 272Q180 290 240 268"/>
+    <g transform="translate(158 186)"><g class="cust" style="--i:0"><circle r="12.5" fill="#fff"/><path d="M-6 0 0-5.6 6 0V6H2V2h-4V6H-6Z" fill="#141414"/></g></g><g transform="translate(262 142)"><g class="cust" style="--i:1"><circle r="12.5" fill="#fff"/><path d="M-6 0 0-5.6 6 0V6H2V2h-4V6H-6Z" fill="#141414"/></g></g><g transform="translate(380 300)"><g class="cust" style="--i:2"><circle r="12.5" fill="#fff"/><path d="M-6 0 0-5.6 6 0V6H2V2h-4V6H-6Z" fill="#141414"/></g></g><g transform="translate(338 356)"><g class="cust" style="--i:3"><circle r="12.5" fill="#fff"/><path d="M-6 0 0-5.6 6 0V6H2V2h-4V6H-6Z" fill="#141414"/></g></g><g transform="translate(166 362)"><g class="cust" style="--i:4"><circle r="12.5" fill="#fff"/><path d="M-6 0 0-5.6 6 0V6H2V2h-4V6H-6Z" fill="#141414"/></g></g><g transform="translate(118 272)"><g class="cust" style="--i:5"><circle r="12.5" fill="#fff"/><path d="M-6 0 0-5.6 6 0V6H2V2h-4V6H-6Z" fill="#141414"/></g></g>
+    <g class="you"><g transform="translate(240 272) scale(1.15)"><path d="M0 0C-5-12-17-19-17-33a17 17 0 0 1 34 0C17-19 5-12 0 0Z" fill="#ff5000" stroke="#fff" stroke-width="2"/><circle cy="-33" r="6.5" fill="#fff"/></g>
+    <rect x="203" y="281" width="74" height="26" rx="13" fill="#fff"/><text x="240" y="299" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="13.5" fill="#141414">Just you</text></g>
+  </svg></div>
+</div></section>
+
+<section class="todo" id="todo"><div class="wrap"><div class="panel todocard">
+  <div><h2>Your marketing to-do list, once I'm on it.</h2><p>You'll hear from me before you wonder where I went. If it's time for a new ad, I'll be the one bringing it up.</p></div>
+  <ul><li><s>Think of an ad idea</s></li><li><s>Write the script</s></li><li><s>Run the campaigns</s></li><li><s>Work out what's working</s></li><li><s>Chase someone for the next ad</s></li><li class="pen">Pick up the phone.<br>Do the move.</li></ul>
+</div></div></section>
+
+<section class="wrap keith" id="keith"><div class="panel keithcard">
+  <div><h2>Hi, I'm Keith. You'll be dealing with me.</h2>
+  <p>No account manager, no ticket number, no report from someone you've never met. You message me on WhatsApp and I'm the one who answers.</p>
+  <p>I write every script myself. I've spent close to $100K on moving ads, so I know what makes someone stop, what makes them laugh, and what makes them call.</p>
+  <p>You know your trade. I'll bring the work in, and you do what you do best.</p>
+  <p class="signoff"><span class="pen sign">Keith</span><span class="role">Founder of So Gud Ads</span></p>
+  <div class="row"><a class="btn" href="https://wa.me/917977119634">Ask me something on WhatsApp</a></div></div>
+<div class="photos"><div class="polaroid back"></div><div class="polaroid"><img src="images/keith.jpg" width="1200" height="1600" alt="Keith Sharma, founder of So Gud Ads"><p class="pen">yep, this is who replies</p></div></div></div></section>
+
+<section class="wrap free"><h2>Not ready to talk? Take what I know for free.</h2>
+  <div class="panel watch">
+    <a class="yt" href="https://www.youtube.com/watch?v=7b87Of1heVA" target="_blank" rel="noopener" aria-label="Watch on YouTube: I Spent $100K on Moving Company Ads. These 4 Convert Best">
+      <img src="https://i.ytimg.com/vi/7b87Of1heVA/maxresdefault.jpg" width="1280" height="720" loading="lazy" alt=""></a>
+    <div><h3>I Spent $100K on Moving Company Ads. These 4 Convert Best</h3>
+      <p>Under three minutes. Use them yourself, even if we never speak.</p>
+      <p class="pen">which one would you try first?</p>
+      <div class="ytlinks"><a class="btn main" href="https://www.youtube.com/watch?v=7b87Of1heVA" target="_blank" rel="noopener">Watch on YouTube</a><a class="btn" href="https://www.youtube.com/@Sogudads" target="_blank" rel="noopener">More videos</a></div></div>
+  </div>
+</section>
+
+<section class="wrap faq"><h2>Go on, ask the awkward ones.</h2>
+  <div><details open><summary>I've been burned by a lead company. Why is this different?</summary><p>You probably paid for a list that other movers were calling too. I make ads for your company, with your name on them, and the people who respond come only to you.</p></details>
+  <details><summary>What if a competitor in my area wants to work with you?</summary><p>I turn them down for as long as we're working together.</p></details>
+  <details><summary>I'm not a moving company. Can we still talk?</summary><p>Yes. Movers are most of what I do, but if you run a service business that lives on booked jobs, get in touch.</p></details>
+  <details><summary>Where do you work?</summary><p>With companies in the USA, the UK and Australia, on calls set to your working hours.</p></details></div>
+</section>
+
+<section class="end"><div class="wrap"><h2>Straight talk.<br>Live campaigns.<br>Real results.</h2>
+  <p class="lead">We'll talk leads and revenue, and I'll show you what's running for my clients right now.</p>
+  <div class="row"><button class="btn main" data-book>Book a call with me</button><a class="btn" href="https://wa.me/917977119634">WhatsApp me</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>So Gud Ads</span><a href="mailto:infogudads@gmail.com">infogudads@gmail.com</a></div></footer>
+
+<dialog id="book" aria-labelledby="bt"><h3 id="bt">Where's your business?</h3><p>So you only see times that suit your working day.</p>
+  <button class="btn" data-region="us">USA</button><button class="btn" data-region="uk">UK</button><button class="btn" data-region="au">Australia</button>
+  <p id="note" role="status"></p><button class="btn" id="close">Not now</button></dialog>
+
+<script>
+// Cal.com booking link for each region
+const BOOKING = {us:'https://cal.com/sogudads/us', uk:'https://cal.com/sogudads/uk', au:'https://cal.com/sogudads/aus'};
+const $ = q => document.querySelector(q), all = q => [...document.querySelectorAll(q)];
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Schedule board
+const jobs = ['3-bed home','2-bed home','Office','4-bed home','Studio','3-bed home',
+  '2-bed home','4-bed home','Studio','3-bed home','Office','2-bed home',
+  'Office','3-bed home','2-bed home','Piano','4-bed home','Studio'];
+const quiet = [1,4,9,17];
+let html = '<span></span>' + ['Mon','Tue','Wed','Thu','Fri','Sat'].map(d => `<span class="day">${d}</span>`).join('');
+for (let t = 0; t < 3; t++) { html += `<span>Truck ${t+1}</span>`; for (let d = 0; d < 6; d++) html += `<span class="job">${jobs[t*6+d].replace(' home', '<i> home</i>')}</span>`; }
+$('#grid').innerHTML = html;
+let timers = [];
+function week(full){
+  $("#boardnote").textContent = full ? "every truck out, every day. more of these, please" : "4 jobs, 3 trucks. we've all had this one";
+  timers.forEach(clearTimeout); timers = [];
+  $('#busy').setAttribute('aria-pressed', full); $('#slow').setAttribute('aria-pressed', !full);
+  all('.job').forEach((j,i) => { const on = full || quiet.includes(i); timers.push(setTimeout(() => j.classList.toggle('on', on), calm ? 0 : i*55)); });
+}
+$('#busy').onclick = () => week(true); $('#slow').onclick = () => week(false); week(false);
+
+document.documentElement.classList.add("js");
+const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); } }), {threshold:.3});
+all(".thoughts p").forEach(p => seen.observe(p));
+
+// Intro
+let introTimers = [];
+// Where each part of the logo sits, left to right: so, G, U, D, A, D, S, !
+const PIECES = [[0,103],[103,232],[232,353],[353,500],[500,660],[660,781],[781,903],[903,970]];
+function gather(){ // the extra O's squeeze back into one
+  all('.o.more').reverse().forEach((o,i) => o.animate({width:'0', borderWidth:'0', marginLeft:'0', opacity:0}, {duration:240, delay:i*35, easing:'ease-in', fill:'both'}));
+  introTimers.push(setTimeout(settle, 430));
+}
+function settle(){ // that "so" slides into its place in the logo, then the letters drop in
+  const so = $('#so'), r = so.getBoundingClientRect(), o = $('.o.first').getBoundingClientRect(), l = $('#land').getBoundingClientRect(), u = l.width/970;
+  const k = 78*u/o.height, x = l.x + 55*u - r.x - (o.x-r.x)*k, y = l.y + 94*u - r.y - (o.y-r.y)*k;
+  const parts = all('#land img');
+  so.animate({transform:`translate(${x}px,${y}px) scale(${k})`}, {duration:420, easing:'cubic-bezier(.65,0,.2,1)', fill:'forwards'});
+  so.animate({opacity:[1,0]}, {duration:120, delay:420, fill:'forwards'});
+  parts[0].animate({opacity:[0,1]}, {duration:120, delay:400, fill:'forwards'});
+  // the truck crosses the screen and each letter drops off the back as it passes
+  const W = 388*u, from = -l.x - W - 20, to = innerWidth - l.x + 20, time = 1500, start = 300, when = X => start + time*(X-from)/(to-from);
+  $('#truck').animate([{opacity:1, transform:`translateX(${from}px)`},{opacity:1, transform:`translateX(${to}px)`}], {duration:time, delay:start});
+  parts.slice(1,7).forEach((p,i) => {
+    p.animate([{opacity:1, transform:'translate(9%,-22%) rotate(9deg) scale(.8)', easing:'cubic-bezier(.4,0,.9,.6)'},{opacity:1, transform:'none', offset:.45, easing:'ease-out'},{opacity:1, transform:'scale(1.08,.82)', offset:.62, easing:'ease-out'},{opacity:1, transform:'scale(.97,1.05)', offset:.82},{opacity:1, transform:'none'}], {duration:440, delay:when((PIECES[i+1][0]-70)*u), fill:'forwards'});
+    p.animate({transform:['none','translateY(-9%)','none']}, {duration:260, delay:start+time+190+(5-i)*28, easing:'ease-out'}); // hop when the ! lands
+  });
+  parts[7].animate([{opacity:1, transform:'scale(0)'},{opacity:1, transform:'scale(1.35)', offset:.55},{opacity:1, transform:'none'}], {duration:380, delay:start+time, easing:'ease-out', fill:'forwards'});
+}
+function endIntro(){
+  if ($('#intro').hidden || $('#intro').classList.contains('up')) return;
+  introTimers.forEach(clearTimeout);
+  $('#intro').classList.add('up'); document.body.classList.remove('locked');
+  setTimeout(() => $('#intro').hidden = true, 850);
+  timers.push(setTimeout(() => week(true), 1900));
+}
+function playIntro(){
+  scrollTo({top:0, behavior:'instant'}); week(false);
+  $('#so').innerHTML = '<b class="s">S</b><span class="o first"></span>' + [0,1,2,3,4,5].map(i => `<span class="o more" style="animation-delay:${1+i*.09}s,${1.8+i*.07}s"></span>`).join('');
+  $('#so').getAnimations().forEach(a => a.cancel());
+  $('#land').innerHTML = PIECES.map(([l,r]) => `<img src="images/logo-transparent.png" alt="" style="clip-path:inset(-20% ${100-r/9.7}% -20% ${l/9.7}%);transform-origin:${(l+r)/19.4}% 95%">`).join('');
+  $('#intro').classList.remove('up'); $('#intro').hidden = false; document.body.classList.add('locked');
+  introTimers = [setTimeout(endIntro, 6000), setTimeout(gather, 2780)];
+}
+$('#intro').onclick = endIntro;
+addEventListener('keydown', e => { if (e.key === 'Escape') endIntro(); });
+$('#replay').onclick = () => { if (!calm) playIntro(); };
+// Play once per visit: coming back from the calendar goes straight to the page
+let seenIntro = false;
+try { seenIntro = !!sessionStorage.getItem('intro'); sessionStorage.setItem('intro', '1'); } catch {}
+if (calm || seenIntro) week(true); else playIntro();
+
+if (!calm) {
+  $('#calls').classList.add('live');
+  // Plays when most of the map is on screen, and again each time it comes back
+  const map = $('#calls .map');
+  new IntersectionObserver(([e]) => {
+    if (e.intersectionRatio >= .6) map.classList.add('in');
+    else if (!e.isIntersecting) map.classList.remove('in');
+  }, {threshold:[0,.6]}).observe(map);
+}
+// The row of ads glides by itself. It waits only while someone is swiping.
+if (!calm) {
+  const row = $('.clips'), set = [...row.children];
+  const width = set.reduce((w, v) => w + v.offsetWidth + 18, 0);
+  for (let n = Math.ceil(Math.max(screen.width, innerWidth) / width) + 1; n > 0; n--)
+    set.forEach(v => { const c = v.cloneNode(); c.setAttribute('aria-hidden', 'true'); row.append(c); });
+  const one = () => row.children[set.length].offsetLeft - row.children[0].offsetLeft;
+  let pos = 0, last = 0, holdTill = 0, near = false, held = false;
+  const hold = () => { held = true; holdTill = performance.now() + 1200; };
+  ['touchstart','touchmove','wheel'].forEach(n => row.addEventListener(n, hold, {passive:true}));
+  row.addEventListener('scroll', () => { if (held) hold(); }, {passive:true});
+  const step = now => {
+    const dt = Math.min(now - last, 50); last = now;
+    if (held && now > holdTill) { held = false; pos = row.scrollLeft; }
+    if (!held) { pos = (pos + dt * .04) % one(); row.scrollLeft = pos; }
+    if (near) requestAnimationFrame(step);
+  };
+  new IntersectionObserver(([e]) => { const was = near; near = e.isIntersecting; if (near && !was) { last = performance.now(); requestAnimationFrame(step); } }).observe(row);
+}
+// YouTube: a silent preview starts when the section is on screen. The thumbnail stays until it is really playing.
+if (!calm) {
+  const yt = $('.yt'), host = 'https://www.youtube-nocookie.com';
+  let frame = null;
+  addEventListener('message', e => {
+    if (!frame || e.source !== frame.contentWindow || e.origin !== host) return;
+    let m; try { m = JSON.parse(e.data); } catch { return; }
+    const state = m.event === 'onStateChange' ? m.info : m.info && m.info.playerState;
+    if (state === 1 && !frame.timer) { const f = frame; f.timer = setTimeout(() => f.classList.add('on'), 3200); }
+  });
+  new IntersectionObserver(([e]) => {
+    if (e.intersectionRatio >= .5 && !frame) {
+      frame = document.createElement('iframe');
+      frame.allow = 'autoplay; encrypted-media'; frame.tabIndex = -1; frame.title = 'Silent preview of the video';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.onload = e => e.target.contentWindow.postMessage('{"event":"listening","id":1}', host);
+      frame.src = host + '/embed/7b87Of1heVA?autoplay=1&mute=1&controls=0&loop=1&playlist=7b87Of1heVA&playsinline=1&rel=0&disablekb=1&fs=0&iv_load_policy=3&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+      yt.append(frame);
+    } else if (!e.isIntersecting && frame) { clearTimeout(frame.timer); frame.remove(); frame = null; }
+  }, {threshold:[0,.5]}).observe(yt);
+}
+// Ad clips: silent, looping, and only playing while on screen. Click to pause.
+all('.clip').forEach(v => {
+  v.muted = true;
+  v.onclick = () => { v.stopped = !v.paused; v.paused ? v.play() : v.pause(); };
+  if (calm) return;
+  new IntersectionObserver(([e]) => { if (e.isIntersecting && !v.stopped) v.play().catch(() => {}); else v.pause(); }, {threshold:.2}).observe(v);
+});
+new IntersectionObserver((e,o) => { if (e[0].isIntersecting) { $('#todo').classList.add('seen'); o.disconnect(); } }, {threshold:.35}).observe($('#todo'));
+
+// Testimonial plays on the page
+$('.playbtn').onclick = e => { const v = $('#testimonial video'); e.currentTarget.remove(); v.controls = true; v.play(); v.focus(); };
+
+// Booking
+all('[data-book]').forEach(b => b.onclick = () => { $('#note').textContent = ''; $('#book').showModal(); });
+$('#close').onclick = () => $('#book').close();
+$('#book').onclick = e => { if (e.target === $('#book')) $('#book').close(); };
+all('[data-region]').forEach(b => b.onclick = () => { const u = BOOKING[b.dataset.region]; if (u) { $('#book').close(); location.href = u; } else $('#note').textContent = `Draft: the ${b.textContent} calendar opens here once its link is added.`; });
+</script>
+</body>
+</html>
