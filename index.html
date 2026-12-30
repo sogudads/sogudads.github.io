@@ -138,10 +138,16 @@ header .btn.main:hover{background:#fff;border-color:#fff;color:var(--ink)}
 @media(hover:hover){.comments img:hover{z-index:1;transform:scale(1.05);box-shadow:0 2px 4px rgb(20 20 20/.08),0 18px 40px rgb(20 20 20/.18)}}
 blockquote{font:700 26px/1.3 Gabarito,sans-serif;margin-top:20px}
 cite{display:block;font-family:Figtree,sans-serif;font-weight:400;font-style:normal;color:var(--soft);font-size:16px;margin-top:6px}
-table{width:100%;border-collapse:collapse;margin-top:28px}
-th,td{text-align:left;padding:14px 12px 14px 0;border-top:1px solid var(--line);font-weight:400}
-thead th{border:0;color:var(--soft);padding-block:6px;font-size:16px}
-td:last-child{font-weight:700}
+.wins{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.wins h3{grid-column:1/-1;font-size:clamp(26px,2.8vw,36px);margin-bottom:6px}
+.win{background:var(--paper);border-radius:22px;padding:clamp(22px,2.6vw,34px)}
+.win.big{grid-column:1/-1;background:var(--brand);display:flex;align-items:center;justify-content:space-between;gap:10px 40px}
+.win p{font-size:18px;line-height:1.45;max-width:34ch}
+.win .num{font:900 clamp(44px,5.4vw,68px)/1 Gabarito,sans-serif;letter-spacing:-.02em;white-space:nowrap;max-width:none;margin-bottom:12px}
+.win.big .num{font-size:clamp(58px,9vw,112px);margin:0;color:#fff}
+.win.big p:last-child{font-size:clamp(19px,2vw,24px);font-weight:600;max-width:22ch}
+.num s{font-size:.5em;font-weight:600;color:var(--soft);text-decoration-thickness:2px;margin-right:.2em;letter-spacing:0}
+.win.now{background:var(--ink);color:#fff}
 .second{margin-top:24px;font-size:18px}
 
 /* Calls + to-do */
@@ -243,6 +249,7 @@ dialog .btn{width:100%;margin-bottom:10px}
  .polaroid .pen{font-size:28px;bottom:12px}
 }
 @media(max-width:680px){
+ .wins .win{grid-column:1/-1} .win.big{flex-wrap:wrap} .win.big .num{font-size:clamp(40px,13vw,72px)}
  .job i{display:none}
  .grid{grid-template-columns:46px repeat(6,1fr);gap:4px;font-size:12.5px}
  .job{font-size:12px;letter-spacing:-.01em}
@@ -318,11 +325,13 @@ dialog .btn{width:100%;margin-bottom:10px}
   <div>
     <h2>First the phone got busy. Then they ran out of trucks.</h2>
     <blockquote>"It literally changed our life."<cite>The owners of KangPack Removals, Sydney</cite></blockquote>
-    <table><thead><tr><th scope="col"><span style="position:absolute;clip-path:inset(50%)">Measure</span></th><th scope="col">When we started</th><th scope="col">A year on</th></tr></thead>
-    <tbody><tr><th scope="row"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 24" role="img" aria-label="Google" style="height:1.2em;width:auto;vertical-align:-.31em"><path fill="#4285F4" d="M9.24 8.19v2.46h5.88c-.18 1.38-.64 2.39-1.34 3.1-.86.86-2.2 1.8-4.54 1.8-3.62 0-6.45-2.92-6.45-6.54s2.83-6.54 6.45-6.54c1.95 0 3.38.77 4.43 1.76L15.4 2.5C13.94 1.08 11.98 0 9.24 0 4.28 0 .11 4.04.11 9s4.17 9 9.13 9c2.68 0 4.7-.88 6.28-2.52 1.62-1.62 2.13-3.91 2.13-5.75 0-.57-.04-1.1-.13-1.54H9.24z"/><path fill="#EA4335" d="M25 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52 0-2.09 1.52-3.52 3.28-3.52s3.28 1.43 3.28 3.52c0 2.07-1.52 3.52-3.28 3.52z"/><path fill="#4285F4" d="M53.58 7.49h-.09c-.57-.68-1.67-1.3-3.06-1.3C47.53 6.19 45 8.72 45 12c0 3.26 2.53 5.81 5.43 5.81 1.39 0 2.49-.62 3.06-1.32h.09v.81c0 2.22-1.19 3.41-3.1 3.41-1.56 0-2.53-1.12-2.93-2.07l-2.22.92c.64 1.54 2.33 3.43 5.15 3.43 2.99 0 5.52-1.76 5.52-6.05V6.49h-2.42v1zm-2.93 8.03c-1.76 0-3.1-1.5-3.1-3.52 0-2.05 1.34-3.52 3.1-3.52 1.74 0 3.1 1.5 3.1 3.54.01 2.03-1.36 3.5-3.1 3.5z"/><path fill="#FBBC05" d="M38 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52 0-2.09 1.52-3.52 3.28-3.52s3.28 1.43 3.28 3.52c0 2.07-1.52 3.52-3.28 3.52z"/><path fill="#34A853" d="M58 .24h2.51v17.57H58z"/><path fill="#EA4335" d="M68.26 15.52c-1.3 0-2.22-.59-2.82-1.76l7.77-3.21-.26-.66c-.48-1.3-1.96-3.7-4.97-3.7-2.99 0-5.48 2.35-5.48 5.81 0 3.26 2.46 5.81 5.76 5.81 2.66 0 4.2-1.63 4.84-2.57l-1.98-1.32c-.66.96-1.56 1.6-2.86 1.6zm-.18-7.15c1.03 0 1.91.53 2.2 1.28l-5.25 2.17c0-2.44 1.73-3.45 3.05-3.45z"/></svg> reviews</th><td>About 250</td><td>600+</td></tr>
-    <tr><th scope="row">Hourly rate</th><td>$140</td><td>$150</td></tr>
-    <tr><th scope="row">Trucks</th><td>What they had</td><td>2 more</td></tr></tbody></table>
-    <p class="second lead">We're still working together. Another client has since added a truck too.</p>
+  </div>
+  <div class="wins">
+    <h3>One year later.</h3>
+    <div class="win big"><p class="num">+2 trucks</p><p>The work outgrew the ones they had. So they bought more.</p></div>
+    <div class="win"><p class="num"><s>$140</s> $150</p><p><b>an hour.</b> That's $10 more for every hour, on every job.</p></div>
+    <div class="win"><p class="num"><s>250</s> 600+</p><p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 24" role="img" aria-label="Google" style="height:1.2em;width:auto;vertical-align:-.31em"><path fill="#4285F4" d="M9.24 8.19v2.46h5.88c-.18 1.38-.64 2.39-1.34 3.1-.86.86-2.2 1.8-4.54 1.8-3.62 0-6.45-2.92-6.45-6.54s2.83-6.54 6.45-6.54c1.95 0 3.38.77 4.43 1.76L15.4 2.5C13.94 1.08 11.98 0 9.24 0 4.28 0 .11 4.04.11 9s4.17 9 9.13 9c2.68 0 4.7-.88 6.28-2.52 1.62-1.62 2.13-3.91 2.13-5.75 0-.57-.04-1.1-.13-1.54H9.24z"/><path fill="#EA4335" d="M25 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52 0-2.09 1.52-3.52 3.28-3.52s3.28 1.43 3.28 3.52c0 2.07-1.52 3.52-3.28 3.52z"/><path fill="#4285F4" d="M53.58 7.49h-.09c-.57-.68-1.67-1.3-3.06-1.3C47.53 6.19 45 8.72 45 12c0 3.26 2.53 5.81 5.43 5.81 1.39 0 2.49-.62 3.06-1.32h.09v.81c0 2.22-1.19 3.41-3.1 3.41-1.56 0-2.53-1.12-2.93-2.07l-2.22.92c.64 1.54 2.33 3.43 5.15 3.43 2.99 0 5.52-1.76 5.52-6.05V6.49h-2.42v1zm-2.93 8.03c-1.76 0-3.1-1.5-3.1-3.52 0-2.05 1.34-3.52 3.1-3.52 1.74 0 3.1 1.5 3.1 3.54.01 2.03-1.36 3.5-3.1 3.5z"/><path fill="#FBBC05" d="M38 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52 0-2.09 1.52-3.52 3.28-3.52s3.28 1.43 3.28 3.52c0 2.07-1.52 3.52-3.28 3.52z"/><path fill="#34A853" d="M58 .24h2.51v17.57H58z"/><path fill="#EA4335" d="M68.26 15.52c-1.3 0-2.22-.59-2.82-1.76l7.77-3.21-.26-.66c-.48-1.3-1.96-3.7-4.97-3.7-2.99 0-5.48 2.35-5.48 5.81 0 3.26 2.46 5.81 5.76 5.81 2.66 0 4.2-1.63 4.84-2.57l-1.98-1.32c-.66.96-1.56 1.6-2.86 1.6zm-.18-7.15c1.03 0 1.91.53 2.2 1.28l-5.25 2.17c0-2.44 1.73-3.45 3.05-3.45z"/></svg> <b>reviews.</b> That's what the next customer sees first.</p></div>
+    <div class="win big now"><p class="num">300+ leads</p><p>Every month, even now. Qualified, exclusive, and never shared with another mover.</p></div>
   </div>
 </div></section>
 
