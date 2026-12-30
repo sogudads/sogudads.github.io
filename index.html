@@ -96,7 +96,8 @@ header .btn.main:hover{background:#fff;border-color:#fff;color:var(--ink)}
 
 /* Pen notes */
 .pen{font:400 34px/1 "Reenie Beanie",cursive;letter-spacing:.01em;color:var(--ink)}
-.lead .pen{font-size:1.75em;line-height:.6;white-space:nowrap;margin-right:.08em}
+.board:has(#busy[aria-pressed=true]) .boardnote{color:#0b8a3e}
+.lead .pen{color:#0b8a3e;font-size:1.75em;line-height:.6;white-space:nowrap;margin-right:.08em}
 .boardnote{margin-top:22px;text-align:right;transform:rotate(-2deg);max-width:none}
 .polaroid .pen{position:absolute;left:0;right:0;bottom:9px;text-align:center;margin:0}
 .keith .signoff{display:flex;align-items:center;gap:16px;margin-top:22px}
